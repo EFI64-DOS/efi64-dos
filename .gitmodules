@@ -85,3 +85,24 @@
 [submodule "zlib"]
 	path = zlib
 	url = https://github.com/EFI64-DOS/zlib.git
+[submodule "git"]
+	path = git
+	url = https://github.com/EFI64-DOS/git.git
+[submodule "rust"]
+	path = rust
+	url = https://github.com/EFI64-DOS/rust.git
+[submodule "llvm"]
+	path = llvm
+	url = https://github.com/EFI64-DOS/llvm.git
+[submodule "sudo"]
+	path = sudo
+	url = https://github.com/EFI64-DOS/sudo.git
+[submodule "SDL"]
+	path = SDL
+	url = https://github.com/EFI64-DOS/SDL.git
+[submodule "glfw"]
+	path = glfw
+	url = https://github.com/EFI64-DOS/glfw.git
+[submodule "nasm"]
+	path = nasm
+	url = https://github.com/EFI64-DOS/nasm.git
