@@ -106,3 +106,12 @@
 [submodule "nasm"]
 	path = nasm
 	url = https://github.com/EFI64-DOS/nasm.git
+[submodule "perl"]
+	path = perl
+	url = https://github.com/EFI64-DOS/perl.git
+[submodule "perlpowertools"]
+	path = perlpowertools
+	url = https://github.com/EFI64-DOS/perlpowertools.git
+[submodule "pkgconf"]
+	path = pkgconf
+	url = https://github.com/EFI64-DOS/pkgconf.git
