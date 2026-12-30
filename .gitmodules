@@ -1,0 +1,87 @@
+[submodule "Nuklear"]
+	path = Nuklear
+	url = https://github.com/EFI64-DOS/Nuklear.git
+[submodule "boot"]
+	path = boot
+	url = https://github.com/EFI64-DOS/boot.git
+[submodule "ca-certificates"]
+	path = ca-certificates
+	url = https://github.com/ebe-forks/ca-certificates.git
+[submodule "doom"]
+	path = doom
+	url = https://github.com/EFI64-DOS/doom.git
+[submodule "drivers"]
+	path = drivers
+	url = https://github.com/EFI64-DOS/drivers.git
+[submodule "efs"]
+	path = efs
+	url = https://github.com/EFI64-DOS/efs.git
+[submodule "emu2"]
+	path = emu2
+	url = https://github.com/EFI64-DOS/emu2.git
+[submodule "gnu"]
+	path = gnu
+	url = https://github.com/EFI64-DOS/gnu.git
+[submodule "gui"]
+	path = gui
+	url = https://github.com/EFI64-DOS/gui.git
+[submodule "installer"]
+	path = installer
+	url = https://github.com/EFI64-DOS/installer.git
+[submodule "jamvm"]
+	path = jamvm
+	url = https://github.com/EFI64-DOS/jamvm.git
+[submodule "kernel"]
+	path = kernel
+	url = https://github.com/EFI64-DOS/kernel.git
+[submodule "legacy"]
+	path = legacy
+	url = https://github.com/EFI64-DOS/legacy.git
+[submodule "lwip"]
+	path = lwip
+	url = https://github.com/EFI64-DOS/lwip.git
+[submodule "musl-libc"]
+	path = musl-libc
+	url = https://github.com/EFI64-DOS/musl-libc.git
+[submodule "ncurses"]
+	path = ncurses
+	url = https://github.com/EFI64-DOS/ncurses.git
+[submodule "net"]
+	path = net
+	url = https://github.com/EFI64-DOS/net.git
+[submodule "newlib"]
+	path = newlib
+	url = https://github.com/EFI64-DOS/newlib.git
+[submodule "openssl"]
+	path = openssl
+	url = https://github.com/EFI64-DOS/openssl.git
+[submodule "pdpmake"]
+	path = pdpmake
+	url = https://github.com/EFI64-DOS/pdpmake.git
+[submodule "qemu"]
+	path = qemu
+	url = https://github.com/EFI64-DOS/qemu.git
+[submodule "quake"]
+	path = quake
+	url = https://github.com/EFI64-DOS/quake.git
+[submodule "runit"]
+	path = runit
+	url = https://github.com/EFI64-DOS/runit.git
+[submodule "shadow"]
+	path = shadow
+	url = https://github.com/EFI64-DOS/shadow.git
+[submodule "shared"]
+	path = shared
+	url = https://github.com/EFI64-DOS/shared.git
+[submodule "system"]
+	path = system
+	url = https://github.com/EFI64-DOS/system.git
+[submodule "test"]
+	path = test
+	url = https://github.com/EFI64-DOS/test.git
+[submodule "tinycc"]
+	path = tinycc
+	url = https://github.com/EFI64-DOS/tinycc.git
+[submodule "zlib"]
+	path = zlib
+	url = https://github.com/EFI64-DOS/zlib.git
