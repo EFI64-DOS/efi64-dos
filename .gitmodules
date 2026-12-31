@@ -115,3 +115,33 @@
 [submodule "pkgconf"]
 	path = pkgconf
 	url = https://github.com/EFI64-DOS/pkgconf.git
+[submodule "cmake"]
+	path = cmake
+	url = https://github.com/EFI64-DOS/cmake.git
+[submodule "cpython"]
+	path = cpython
+	url = https://github.com/EFI64-DOS/cpython.git
+[submodule "gcompat"]
+	path = gcompat
+	url = https://github.com/EFI64-DOS/gcompat.git
+[submodule "libfuse"]
+	path = libfuse
+	url = https://github.com/EFI64-DOS/libfuse.git
+[submodule "libvterm"]
+	path = libvterm
+	url = https://github.com/EFI64-DOS/libvterm.git
+[submodule "ninja"]
+	path = ninja
+	url = https://github.com/EFI64-DOS/ninja.git
+[submodule "ntfs-3g"]
+	path = ntfs-3g
+	url = https://github.com/EFI64-DOS/ntfs-3g.git
+[submodule "procps"]
+	path = procps
+	url = https://github.com/EFI64-DOS/procps.git
+[submodule "st"]
+	path = st
+	url = https://github.com/EFI64-DOS/st.git
+[submodule "systemd"]
+	path = systemd
+	url = https://github.com/EFI64-DOS/systemd.git
