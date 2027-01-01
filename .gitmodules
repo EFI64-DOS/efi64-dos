@@ -145,3 +145,6 @@
 [submodule "systemd"]
 	path = systemd
 	url = https://github.com/EFI64-DOS/systemd.git
+[submodule "epkg"]
+	path = epkg
+	url = https://github.com/EFI64-DOS/epkg.git
