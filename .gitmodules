@@ -148,3 +148,6 @@
 [submodule "epkg"]
 	path = epkg
 	url = https://github.com/EFI64-DOS/epkg.git
+[submodule "mpv"]
+	path = mpv
+	url = https://github.com/EFI64-DOS/mpv.git
